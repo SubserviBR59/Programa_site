@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carometro</title>
+ <link rel="stylesheet" href="../assets/CadastroUsuario.css">
+</head>
+<body>
+    <div>
+        <h1>Cadastro de Usuarios</h1>
+    </div>
+    <aside>
+        <nav>
+            <h3>Navegação</h3>
+            <p><a href="cadastroTurmas.html">Cadastro De turmas</a></p>
+            <p><a href="VisualizarTumas.html">Visualizar Turmas</a></p>
+            <p><a href="FormarTurmas.html">Atribuir à Turma</a></p>
+        </nav>
+    </aside>
+
+    <form enctype="multipart/form-data" id ="cadastro_user">
+        <div>
+            <section>
+                <br><input type="file" id="foto_perfil" name ="foto_de_perfil"/><br>
+                <br><label for="foto_perfil">Selecione uma foto para o perfil do usuario</label><br>
+            </section>
+        </div>
+        <div>
+            <section class="informe_usuario">
+                <br><label for="nome_perfil">Digite o Nome do Usuario: </label>
+                <input type="text" id="nome_perfil" name="nome_de_perfil" required><br>
+
+                <br><label for="email_perfil">Digite o Email do Usuario: </label>
+                <input type="email" id="email_perfil" name="email_de_perfil" required><br>
+
+                <br><label for="senha_perfil">Digite Senha do Usuario: </label>
+                <input type="password" id="senha_perfil" name="senha_de_perfil" required><br>
+
+                <br><label for="data_nascimento">Digite a Data de Nascimento do Usuario:</label>
+                <input type="date"id="data_nascimento" name="nascimento_de_perfil"required><br>
+
+                <br><label for="tipo_perfil">Escolha o Tipo de Usuario: </label>
+                <select id="tipo_perfil" name="tipo_perfil">
+                    <option value="ALUNO">Aluno</option>
+                    <option value="PROFESSOR">Professor</option>
+                    <option value="ADMIN">Administrador</option>
+                </select><br>
+            </section>
+        </div>
+
+        <!-- Campos específicos -->
+        <div id = "campo_aluno">
+            <h2>Dados do Aluno</h2>
+            <br><label for = "matrícula">Matrícula: </label>
+            <input type="text" id = "matricula"name="aluno_matricula"><br>
+            
+            <br><label for ="telefone_aluno">Telefone do Aluno:</label>
+            <input type="tel" id="telefone_aluno" name="telefone_aluno"><br>
+            
+            <br><label for ="telefone_responsavel">Telefone do Responsável:</label>
+            <input type="tel" id ="telefone_responsavel "name="telefone_responsavel"><br>
+        </div>
+
+        <div id = "campo_professor">
+            <h2>Dados do Professor</h2>
+            <br><label for ="numero_contrato">Número do Contrato:</label>
+            <input type="text" id ="numero_contrato" name="numero_contrato"><br>
+
+            <br><label for="telefone_professor">Telefone:</label>
+            <input type="tel" id = "telefone_professor" name="telefone_professor" ><br>
+
+            <br><label for ="professor_formacao">Formação:</label>
+            <input type="text" id="professor_formacao" name="formacao_professor"><br>
+
+            <br><label for ="salario_professor">Salário:</label>
+            <input type="number" id ="salario_professor" name="salario_professor"><br>
+
+            <br><label for = "categoria_professor">Categoria:</label>
+            <select id="categoria_professor" name="categoria_professor">
+                        <option value="Contratado">Contratado</option>
+                        <option value="Concursado">Concursado</option>
+                    </select><br>
+        </div>
+
+        <div id = "campo_admin">
+            <h2>Dados do Administrador</h2>
+            <label for = "setor_admin">Setor:</label>
+            <input type="text" name="setor_admin">
+        </div>
+
+        <div>
+            <br><input type="submit"value="Cadastre-se"> 
+            <input type="reset" value="Limpar Campos"><br>
+        </div>
+    </form>
+
+
+    <script src="/JavaScript/CadastroUsuaio_API.js"></script>
+    <script src="/JavaScript/CadastroUsuario_Controle.js"></script>    
+
+    </main>
+    <footer>Carometro by escravo 2025</footer>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil do Usuário</title>
+    <link rel="stylesheet" href="../assets/Perfil.css">
+</head>
+<body>
+    <a href="/paginas/VisualizarTumas.html" class="voltar">← Voltar</a>
+    
+    <h1>Perfil do Usuário</h1>
+
+    <!-- Seção de informações do usuário -->
+    <div id="informacoes_usuario">
+        <img id="fotoPerfil" src="" alt="Foto do usuário" width="120" height="120">
+        <h2 id="nome_Usuario">Carregando...</h2>
+        <p><strong>ID:</strong> <span id="id_Usuario"></span></p>
+        <p><strong>Idade:</strong> <span id="id_adeUsuario"></span></p>
+        <p><strong>Tipo:</strong> <span id="tipo_Usuario"></span></p>
+        <p><strong>Email:</strong> <span id="email_Usuario"></span></p>
+    </div>
+
+    <div id="informacoes_professor" style="display:none">
+        <h2>Informações do Professor</h2>
+        <p><strong>Número Contrato:</strong> <span id="Num_prof"></span></p>
+        <p><strong>Telefone:</strong> <span id="telefone_prof"></span></p>
+        <p><strong>Formação:</strong> <span id="formacao_prof"></span></p>
+        <p><strong>Salário:</strong> <span id="Salario_prof"></span></p>
+        <p><strong>Categoria:</strong> <span id="categoria_prof"></span></p>
+    </div>
+
+    <div id="informacoes_admin" style="display:none">
+        <h2>Informações do Administrador</h2>
+        <p><strong>Setor:</strong> <span id="Setor_admin"></span></p>
+    </div>
+
+        <!-- Seção do Aluno -->
+    <div id="informacoes_aluno" style="display:none">
+        <h2>Informações do Aluno</h2>
+        <p><strong>Matricula:</strong> <span id="Matricula_aluno"></span></p>
+        <p><strong>Telefone Aluno:</strong> <span id="telefone_aluno"></span></p>
+        <p><strong>Telefone Responsável:</strong> <span id="telefone_responsavel"></span></p>
+        <p><strong>Avaliação Geral:</strong> <span id="mediaGeral"></span></p>
+        
+        <div id="mediasDisciplinas">
+        <h3>Médias por Disciplina:</h3>
+        <ul id="listaMedias"></ul>
+    </div>
+
+        <!-- Avaliação do Aluno -->
+    <div id="avaliarAluno">
+        <form id="formAvaliacao">
+            <h2>Avaliar Aluno</h2>
+
+            <!-- Sociabilidade -->
+            <div class="avaliacao-grupo">
+                <h3>Sociabilidade</h3>
+                <div class="estrelas">
+                    <input type="radio" id="soc5" name="sociabilidade" value="5"><label for="soc5">&#9733;</label>
+                    <input type="radio" id="soc4" name="sociabilidade" value="4"><label for="soc4">&#9733;</label>
+                    <input type="radio" id="soc3" name="sociabilidade" value="3"><label for="soc3">&#9733;</label>
+                    <input type="radio" id="soc2" name="sociabilidade" value="2"><label for="soc2">&#9733;</label>
+                    <input type="radio" id="soc1" name="sociabilidade" value="1"><label for="soc1">&#9733;</label>
+                </div>
+            </div>
+
+            <!-- Participação -->
+            <div class="avaliacao-grupo">
+                <h3>Participação</h3>
+                <div class="estrelas">
+                    <input type="radio" id="par5" name="participacao" value="5"><label for="par5">&#9733;</label>
+                    <input type="radio" id="par4" name="participacao" value="4"><label for="par4">&#9733;</label>
+                    <input type="radio" id="par3" name="participacao" value="3"><label for="par3">&#9733;</label>
+                    <input type="radio" id="par2" name="participacao" value="2"><label for="par2">&#9733;</label>
+                    <input type="radio" id="par1" name="participacao" value="1"><label for="par1">&#9733;</label>
+                </div>
+            </div>
+
+            <!-- Responsabilidade -->
+            <div class="avaliacao-grupo">
+                <h3>Responsabilidade</h3>
+                <div class="estrelas">
+                    <input type="radio" id="res5" name="responsabilidade" value="5"><label for="res5">&#9733;</label>
+                    <input type="radio" id="res4" name="responsabilidade" value="4"><label for="res4">&#9733;</label>
+                    <input type="radio" id="res3" name="responsabilidade" value="3"><label for="res3">&#9733;</label>
+                    <input type="radio" id="res2" name="responsabilidade" value="2"><label for="res2">&#9733;</label>
+                    <input type="radio" id="res1" name="responsabilidade" value="1"><label for="res1">&#9733;</label>
+                </div>
+            </div>
+
+            <!-- Assiduidade -->
+            <div class="avaliacao-grupo">
+                <h3>Assiduidade</h3>
+                <div class="estrelas">
+                    <input type="radio" id="ass5" name="assiduidade" value="5"><label for="ass5">&#9733;</label>
+                    <input type="radio" id="ass4" name="assiduidade" value="4"><label for="ass4">&#9733;</label>
+                    <input type="radio" id="ass3" name="assiduidade" value="3"><label for="ass3">&#9733;</label>
+                    <input type="radio" id="ass2" name="assiduidade" value="2"><label for="ass2">&#9733;</label>
+                    <input type="radio" id="ass1" name="assiduidade" value="1"><label for="ass1">&#9733;</label>
+                </div>
+            </div>
+
+            <p>
+                <label for="disciplinaSelect">Disciplina:</label>
+                <select id="disciplinaSelect">
+                    <option value="">Selecione uma disciplina</option>
+                </select>
+            </p>
+
+            <p>
+                <button type="submit" id="btnAvaliar">Enviar Avaliação</button>
+            </p>
+
+            <p id="statusAvaliacao"></p>
+        </form>
+
+
+
+    </div>
+
+    <!-- Aviso para o Aluno -->
+    <div id="avisoAluno">
+        <h3>DEIXE UM AVISO:</h3>
+        <textarea id="textoAviso" rows="3" cols="50" placeholder="Digite seu aviso sobre o aluno..."></textarea><br>
+        <button id="btnEnviarAviso">Enviar Aviso</button>
+    </div> 
+
+    <script src="/JavaScript/BuscarPerfil_Usuario.js"></script>
+    <script src="/JavaScript/Avaliacao.js"></script>
+    <script src="/JavaScript/ControlePaginaPerfil.js"></script>
+    <script src="/JavaScript/CarregarDisciplina.js"></script>
+</body>
+</html>
